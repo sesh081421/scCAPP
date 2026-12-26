@@ -21,9 +21,12 @@ tests/                   Model, alignment and evaluation tests
 
 ## Installation
 
-Run the following commands from the repository root. The reference environment uses Python 3.10 and PyTorch 2.10.
+The reference environment uses Python 3.10 and PyTorch 2.10. Clone the repository and install scCAPP in a virtual environment.
 
 ```bash
+git clone https://github.com/sesh081421/scCAPP.git
+cd scCAPP
+
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -U pip
@@ -118,3 +121,7 @@ The [examples](examples/README.md) show how to reuse a checkpoint, inspect predi
 - The runner loads measured test signals for scoring after saving the predictions. Summary tables report means and sample standard deviations across seeds.
 
 See the [model description](src/sccapp/README.md) for the probability calculation and evaluation details. Run `python -m unittest discover -s tests -v` to check the implementation.
+
+## License
+
+The scCAPP code and documentation are available under the [MIT License](LICENSE). The datasets are distributed separately and retain the terms of their [original sources](configs/README.md#data-sources).
